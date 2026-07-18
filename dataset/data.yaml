@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['glioma', 'healthy', 'meningioma', 'pituitary']
+
+roboflow:
+  workspace: test-cv3sl
+  project: brain-tumor-noh6o
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-cv3sl/brain-tumor-noh6o/dataset/1
